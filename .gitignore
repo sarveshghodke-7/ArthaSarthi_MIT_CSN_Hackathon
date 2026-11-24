@@ -1,0 +1,14 @@
+# virtual environments
+venv/
+.venv/
+
+# env files
+.env
+venv_old/
+# python cache
+__pycache__/
+*.pyc
+
+
+# credentials
+gcp-credentials.json
